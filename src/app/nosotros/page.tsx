@@ -39,6 +39,33 @@ const socios = [
   },
 ];
 
+/**
+ * Preguntas de intencion local. Cada respuesta esta tomada del texto que ya
+ * existe mas abajo en la pagina: ninguna afirma nada que no estuviera dicho.
+ */
+const faqs = [
+  {
+    q: "¿Dónde estáis?",
+    a: "En Gijón, Asturias. Somos dos personas y trabajamos desde aquí para empresas de toda España.",
+  },
+  {
+    q: "¿Trabajáis solo con empresas de Asturias?",
+    a: "No. Nos desplazamos cuando el proyecto lo pide, pero la mayor parte del trabajo es remoto. De nuestros clientes, unos están a veinte minutos y otros en Madrid o Valencia.",
+  },
+  {
+    q: "¿Con quién hablo si os contrato?",
+    a: "Con quien diseña y construye el sistema. No hay comercial, ni gestor de cuenta, ni un equipo al que explicarle otra vez lo que ya contaste.",
+  },
+  {
+    q: "¿Cuántas personas sois?",
+    a: "Dos: David Jiménez y Danna Andrade. Es una agencia pequeña a propósito — no cogemos veinte proyectos a la vez.",
+  },
+  {
+    q: "¿Qué pasa si mi proyecto no encaja con vosotros?",
+    a: "Te lo decimos en el diagnóstico y te ahorramos el presupuesto. Preferimos no hacer un proyecto que construir algo inútil.",
+  },
+];
+
 export default function Nosotros() {
   return (
     <>
@@ -46,10 +73,11 @@ export default function Nosotros() {
       <main>
         <header className="page-hero">
           <div className="wrap">
-            <span className="eyebrow">Nosotros</span>
-            <h1>Detrás de cada<br />proyecto, <span className="serif">personas</span>.</h1>
+            <span className="eyebrow">Nosotros · Gijón, Asturias</span>
+            <h1>Agencia de automatización<br />con IA en Asturias.<br />Detrás, <span className="serif">personas</span>.</h1>
             <p className="lede">
-              Venimos del marketing digital. Eso nos dio algo que la mayoría de equipos técnicos no tienen: entender el negocio antes de tocar una línea de código. Cuando sumamos esa visión a la capa de automatización e IA, el resultado es distinto — sistemas que encajan con cómo funciona realmente una empresa, no con cómo debería funcionar en teoría.
+              Somos una agencia de automatización con IA con base en Gijón, Asturias, y
+              trabajamos para empresas de toda España. Venimos del marketing digital. Eso nos dio algo que la mayoría de equipos técnicos no tienen: entender el negocio antes de tocar una línea de código. Cuando sumamos esa visión a la capa de automatización e IA, el resultado es distinto — sistemas que encajan con cómo funciona realmente una empresa, no con cómo debería funcionar en teoría.
             </p>
           </div>
         </header>
@@ -62,7 +90,13 @@ export default function Nosotros() {
                 <div key={s.nombre} className="socio-card">
                   <div className="socio-foto">
                     {s.foto ? (
-                      <Image src={s.foto} alt={s.nombre} fill style={{ objectFit: "cover", objectPosition: "top" }} />
+                      <Image
+                        src={s.foto}
+                        alt={`${s.nombre} — ${s.tags[0]} en Automatiza tu Empresa, Gijón`}
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 592px"
+                        style={{ objectFit: "cover", objectPosition: "top" }}
+                      />
                     ) : (
                       <div className="socio-placeholder">{s.iniciales}</div>
                     )}
@@ -145,6 +179,29 @@ export default function Nosotros() {
           </div>
         </section>
 
+        {/* FAQ */}
+        <section className="svc-section faq" style={{ background: "var(--bg-2)" }}>
+          <div className="wrap">
+            <div className="faq-grid">
+              <div className="sticky-info">
+                <span className="eyebrow">Preguntas frecuentes</span>
+                <h2 style={{ marginTop: "20px" }}>Lo que nos<br />suelen <span className="serif">preguntar.</span></h2>
+                <p style={{ marginTop: "20px", fontSize: "15px", color: "var(--ink-2)", lineHeight: "1.55" }}>
+                  ¿Tu caso es distinto? <Link href="/contacto" style={{ color: "var(--ink)", textDecoration: "underline" }}>Cuéntanoslo.</Link>
+                </p>
+              </div>
+              <div className="faq-list">
+                {faqs.map((f) => (
+                  <details key={f.q}>
+                    <summary>{f.q}</summary>
+                    <p>{f.a}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* CTA */}
         <section className="cta-final">
           <div className="wrap">
@@ -175,6 +232,49 @@ export default function Nosotros() {
               { "@type": "ListItem", position: 1, name: "Inicio", item: "https://www.automatizatuempresa.com" },
               { "@type": "ListItem", position: 2, name: "Quiénes somos", item: "https://www.automatizatuempresa.com/nosotros" },
             ],
+          }),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faqs.map((f) => ({
+              "@type": "Question",
+              name: f.q,
+              acceptedAnswer: { "@type": "Answer", text: f.a },
+            })),
+          }),
+        }}
+      />
+      {/*
+        Las dos personas como entidades propias. Sin jobTitle: la pagina no
+        atribuye cargos a nadie y no vamos a inventarlos aqui.
+      */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": socios.map((s) => ({
+              "@type": "Person",
+              "@id": `https://www.automatizatuempresa.com/nosotros#${s.iniciales.toLowerCase()}`,
+              name: s.nombre,
+              image: `https://www.automatizatuempresa.com${s.foto}`,
+              knowsAbout: s.tags,
+              worksFor: { "@id": "https://www.automatizatuempresa.com/#organization" },
+              workLocation: {
+                "@type": "Place",
+                address: {
+                  "@type": "PostalAddress",
+                  addressLocality: "Gijón",
+                  addressRegion: "Asturias",
+                  addressCountry: "ES",
+                },
+              },
+            })),
           }),
         }}
       />
