@@ -32,6 +32,9 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+# ...salvo las plantillas, que no llevan credenciales y documentan
+# que variables necesita el proyecto.
+!.env*.example
 
 # vercel
 .vercel

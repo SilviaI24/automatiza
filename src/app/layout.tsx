@@ -28,6 +28,17 @@ const geistMono = Geist_Mono({
 });
 
 
+/**
+ * ID de medicion de GA4. Vive en una variable para que cambiar de propiedad no
+ * exija editar este fichero. Aviso: NEXT_PUBLIC_* se incrusta durante
+ * `next build`, asi que cambiarla en Vercel obliga a volver a desplegar — no
+ * basta con guardar la variable.
+ *
+ * El respaldo es la propiedad 402813474, que mide desde el 2026-07-30. Si la
+ * variable falta, la medicion sigue funcionando como hasta ahora.
+ */
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-SQWY9MS3RR";
+
 const BASE_URL = "https://www.automatizatuempresa.com";
 
 export const metadata: Metadata = {
@@ -184,14 +195,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-SQWY9MS3RR"
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
           strategy="afterInteractive"
         />
         <Script id="gtag-init" strategy="afterInteractive">{`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'G-SQWY9MS3RR');
+          gtag('config', '${GA_ID}');
         `}</Script>
       </body>
     </html>
