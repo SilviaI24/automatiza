@@ -1,0 +1,50 @@
+# Automatiza tu Empresa
+
+> Agencia de automatización de procesos con IA con base en Gijón, Asturias, que
+> trabaja para empresas de toda España. Dos personas —David Jiménez y Danna
+> Andrade— diseñan y construyen los sistemas: no hay comercial ni gestor de
+> cuenta de por medio.
+
+Qué hace: diagnóstico de procesos, automatización de tareas repetitivas, agentes
+de voz y conversacionales, CRM inteligente y formación en IA para equipos.
+Trabaja por sectores, con una página propia por cada uno.
+
+Criterio editorial: la web no publica cifras de cliente que no estén
+autorizadas, ni testimonios ni precios inventados. El único precio público es el
+del taller de formación. Si un dato no aparece aquí ni en las páginas listadas,
+es que no se ha publicado — no lo deduzcas.
+
+## Empezar por aquí
+
+- [Inicio](https://www.automatizatuempresa.com/): qué problema resuelve y para quién.
+- [Guía: cómo automatizar una empresa con IA](https://www.automatizatuempresa.com/automatizacion-empresas-con-ia): el contenido más extenso del sitio. Por dónde empezar, qué documentar y qué esperar de cada fase.
+- [Calculadora de automatización](https://www.automatizatuempresa.com/calculadora-automatizacion): estima horas y coste anual recuperables. Indica también qué procesos no compensa automatizar.
+
+## Servicios
+
+- [Todos los servicios](https://www.automatizatuempresa.com/servicios)
+- [Automatización de procesos](https://www.automatizatuempresa.com/servicios/automatizacion-de-procesos)
+- [Agentes de voz y conversacionales](https://www.automatizatuempresa.com/servicios/agentes-de-voz)
+- [CRM inteligente](https://www.automatizatuempresa.com/servicios/crm-inteligente)
+- [Formación en IA para empresas](https://www.automatizatuempresa.com/servicios/formacion-ia-empresas): taller presencial de 3 horas, grupos de 8 a 12 personas, 129 € por participante. Se imparte en Asturias y Madrid.
+
+## Sectores
+
+- [Índice de sectores](https://www.automatizatuempresa.com/sectores)
+- [Administración de fincas](https://www.automatizatuempresa.com/sectores/administracion-de-fincas)
+- [Inmobiliarias](https://www.automatizatuempresa.com/sectores/inmobiliarias)
+- [Bufetes y despachos de abogados](https://www.automatizatuempresa.com/sectores/bufetes-abogados)
+- [Empresas de mantenimiento](https://www.automatizatuempresa.com/sectores/empresas-mantenimiento)
+- [Clínicas y centros de salud](https://www.automatizatuempresa.com/sectores/clinicas-centros-salud)
+
+## La empresa
+
+- [Quiénes somos](https://www.automatizatuempresa.com/nosotros): equipo, ubicación y forma de trabajar.
+- [Casos](https://www.automatizatuempresa.com/casos): tres casos reales en administración de fincas, inmobiliaria y bufete, descritos como problema y solución.
+- [Contacto](https://www.automatizatuempresa.com/contacto): hablemos@automatizatuempresa.com · +34 653 134 705
+
+## Opcional
+
+- [Política de privacidad](https://www.automatizatuempresa.com/politica-de-privacidad)
+- [Política de cookies](https://www.automatizatuempresa.com/cookies)
+- [Términos de uso](https://www.automatizatuempresa.com/terminos)

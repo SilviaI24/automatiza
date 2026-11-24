@@ -49,7 +49,7 @@ export default function Contacto() {
           <div className="wrap">
             <span className="eyebrow">Contacto</span>
             <h1>Hablemos<br />de tu <span className="serif">empresa</span>.</h1>
-            <p className="lede">Cuéntanos cómo trabaja tu equipo. Escuchamos, hacemos las preguntas que importan y te damos una primera opinión honesta sobre qué podría automatizarse — y si tiene sentido hacerlo.</p>
+            <p className="lede">Cuéntanos cómo trabaja tu equipo. Escuchamos, hacemos las preguntas que importan y te damos una primera opinión honesta sobre qué podría automatizarse — y si tiene sentido hacerlo. Al otro lado estamos <Link href="/nosotros" style={{ color: "var(--ink)", textDecoration: "underline" }}>las dos personas</Link> que diseñan y construyen los sistemas.</p>
           </div>
         </header>
 

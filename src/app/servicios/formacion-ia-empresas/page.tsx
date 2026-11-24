@@ -534,7 +534,7 @@ export default function FormacionIaEmpresas() {
                 </h2>
                 <p style={{ fontSize: "17px", lineHeight: "1.6", color: "var(--ink-2)", marginBottom: "20px" }}>
                   El taller lo imparte <strong style={{ color: "var(--ink)" }}>David Jiménez</strong>,
-                  socio de Automatiza tu Empresa. No es un formador que explica herramientas: es
+                  <Link href="/nosotros" style={{ color: "var(--ink)", textDecoration: "underline" }}>socio de Automatiza tu Empresa</Link>. No es un formador que explica herramientas: es
                   quien diseña y construye los agentes de IA y los sistemas de automatización que
                   usan nuestros clientes.
                 </p>
