@@ -77,9 +77,9 @@ export default function Casos() {
           <div className="wrap">
             <div className="casos-home-grid">
               {visible.map((c) => (
-                <article key={c.id} className={`caso-home${c.dark ? " dark" : ""}`}>
+                <article key={c.id} id={c.id} className={`caso-home${c.dark ? " dark" : ""}`}>
                   <div className="caso-home-label">
-                    <span className="caso-sector">{c.sector}</span>
+                    <h2 className="caso-sector">{c.sector}</h2>
                     <span className="caso-detail">{c.detail}</span>
                   </div>
                   <div className="caso-home-body">
@@ -127,6 +127,30 @@ export default function Casos() {
         </section>
       </main>
       <Footer />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            name: "Casos de automatización con IA",
+            itemListElement: cases.map((c, i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              item: {
+                "@type": "Article",
+                headline: `Automatización con IA en ${c.sector.toLowerCase()}`,
+                about: c.sector,
+                articleSection: "Casos",
+                description: c.problema,
+                author: { "@id": "https://www.automatizatuempresa.com/#organization" },
+                publisher: { "@id": "https://www.automatizatuempresa.com/#organization" },
+                mainEntityOfPage: `https://www.automatizatuempresa.com/casos#${c.id}`,
+              },
+            })),
+          }),
+        }}
+      />
     </>
   );
 }
