@@ -83,6 +83,28 @@ export default function Nosotros() {
               Somos una agencia de automatización con IA con base en Gijón, Asturias, y
               trabajamos para empresas de toda España. Venimos del marketing digital. Eso nos dio algo que la mayoría de equipos técnicos no tienen: entender el negocio antes de tocar una línea de código. Cuando sumamos esa visión a la capa de automatización e IA, el resultado es distinto — sistemas que encajan con cómo funciona realmente una empresa, no con cómo debería funcionar en teoría.
             </p>
+
+            {/*
+              Indice, no seccion de venta. Quien llega aqui buscando proveedor
+              —"agencia automatizacion asturias" es la consulta que mas clics
+              trae a la web— se encontraba dos biografias antes de saber que
+              vendemos. Esto va deliberadamente seco: tres destinos y una linea
+              cada uno.
+            */}
+            <nav className="nosotros-indice" aria-label="Qué hacemos">
+              <Link href="/servicios">
+                <span className="ti">Servicios →</span>
+                <span className="de">Agentes de voz y conversacionales, automatización de procesos, CRM con IA y formación.</span>
+              </Link>
+              <Link href="/sectores">
+                <span className="ti">Sectores →</span>
+                <span className="de">Administración de fincas, inmobiliarias, despachos, clínicas y mantenimiento.</span>
+              </Link>
+              <Link href="/casos">
+                <span className="ti">Casos →</span>
+                <span className="de">Tres proyectos reales: el problema de partida y lo que cambió.</span>
+              </Link>
+            </nav>
           </div>
         </header>
 

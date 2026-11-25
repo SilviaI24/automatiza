@@ -26,6 +26,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/sectores/clinicas-centros-salud`,                lastModified: "2026-10-07", changeFrequency: "monthly", priority: 0.8  },
     { url: `${base}/casos`,                                          lastModified: "2026-11-25", changeFrequency: "monthly", priority: 0.8  },
     { url: `${base}/contacto`,                                       lastModified: "2026-11-25", changeFrequency: "monthly", priority: 0.7  },
-    { url: `${base}/nosotros`,                                       lastModified: "2026-11-24", changeFrequency: "monthly", priority: 0.9  },
+    { url: `${base}/nosotros`,                                       lastModified: "2026-11-25", changeFrequency: "monthly", priority: 0.9  },
   ];
 }

@@ -601,6 +601,16 @@ td:first-child{font-weight:500;color:var(--ink);width:32%}
 .svc-card-home:hover{border-color:var(--accent);box-shadow:0 4px 20px rgba(27,94,59,.08)}
 .svc-card-home h3{font-size:20px;font-weight:700;line-height:1.2}
 .svc-card-home p{font-size:15px;color:var(--muted);line-height:1.6;flex:1}
+/* Indice de /nosotros: tres destinos entre la entradilla y las biografias.
+   Sin tarjetas ni relleno — es un indice, no una seccion de venta. */
+.nosotros-indice{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:44px;padding-top:28px;border-top:1px solid var(--line-soft)}
+.nosotros-indice a{display:flex;flex-direction:column;gap:7px;color:var(--ink);transition:color .2s ease}
+.nosotros-indice a:hover{color:var(--accent)}
+.nosotros-indice .ti{font-size:17px;font-weight:600;line-height:1.2}
+.nosotros-indice .de{font-size:14px;color:var(--ink-2);line-height:1.5}
+@media (max-width:768px){
+  .nosotros-indice{grid-template-columns:1fr;gap:22px}
+}
 .svc-card-link{font-size:14px;font-weight:600;color:var(--accent);margin-top:4px}
 
 /* ======================== RESPONSIVE ======================== */
