@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/sectores`,                                       lastModified: "2026-07-28", changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/sectores/administracion-de-fincas`,              lastModified: "2026-10-07", changeFrequency: "monthly", priority: 0.8  },
     { url: `${base}/sectores/inmobiliarias`,                         lastModified: "2026-10-07", changeFrequency: "monthly", priority: 0.8  },
-    { url: `${base}/sectores/bufetes-abogados`,                      lastModified: "2026-10-07", changeFrequency: "monthly", priority: 0.8  },
+    { url: `${base}/sectores/bufetes-abogados`,                      lastModified: "2026-11-25", changeFrequency: "monthly", priority: 0.8  },
     { url: `${base}/sectores/empresas-mantenimiento`,                lastModified: "2026-10-07", changeFrequency: "monthly", priority: 0.8  },
     { url: `${base}/sectores/clinicas-centros-salud`,                lastModified: "2026-10-07", changeFrequency: "monthly", priority: 0.8  },
     { url: `${base}/casos`,                                          lastModified: "2026-11-24", changeFrequency: "monthly", priority: 0.8  },

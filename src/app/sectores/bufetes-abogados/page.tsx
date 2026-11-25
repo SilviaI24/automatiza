@@ -7,19 +7,19 @@ const BASE = "https://www.automatizatuempresa.com";
 const URL = `${BASE}/sectores/bufetes-abogados`;
 
 export const metadata: Metadata = {
-  title: "IA para bufetes y despachos",
+  title: "Automatización para despachos de abogados",
   description:
-    "Automatización para bufetes de abogados: filtrado de consultas, gestión del embudo de clientes y onboarding de casos sin trabajo administrativo manual.",
+    "Automatización con IA para despachos de abogados y bufetes: filtrado de consultas, onboarding de casos y seguimiento de presupuestos sin gestión manual.",
   alternates: { canonical: URL },
   openGraph: {
-    title: "IA para bufetes y despachos | Automatiza tu Empresa",
+    title: "Automatización para despachos de abogados | Automatiza tu Empresa",
     description: "Filtra consultas, gestiona el embudo de clientes y automatiza el onboarding. Los abogados se dedican a ejercer, no a administrar.",
     url: URL,
     images: [{ url: "/og.png", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "IA para bufetes y despachos",
+    title: "Automatización para despachos de abogados",
     description: "Automatiza el filtrado de consultas y el onboarding. El equipo jurídico se dedica a ejercer.",
     images: ["/og.png"],
   },
@@ -31,8 +31,8 @@ const schemas = [
     "@type": "WebPage",
     "@id": `${URL}#webpage`,
     url: URL,
-    name: "IA para bufetes y despachos de abogados",
-    dateModified: "2026-07-21",
+    name: "Automatización para despachos de abogados y bufetes",
+    dateModified: "2026-11-25",
     isPartOf: { "@id": `${BASE}/#website` },
   },
   {
@@ -134,7 +134,7 @@ export default function BufetesPage() {
         <header className="page-hero">
           <div className="wrap">
             <span className="eyebrow">Sector · Bufetes y despachos de abogados</span>
-            <h1>Automatización IA para<br /><span className="serif">bufetes</span> y despachos.</h1>
+            <h1>Automatización IA para<br /><span className="serif">despachos</span> de abogados.</h1>
             <p className="lede">
               Un bufete de abogados tiene dos tipos de trabajo: el trabajo jurídico — que requiere criterio, experiencia y responsabilidad — y el trabajo administrativo que lo rodea, que no requiere ninguno de los tres. Un sistema de IA separa ambos. El equipo jurídico se dedica a ejercer; el sistema gestiona el embudo de entrada, el onboarding y el seguimiento.
             </p>
