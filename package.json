@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "verificar:consentimiento": "node scripts/comprobar-consentimiento.mjs"
   },
   "dependencies": {
     "@types/nodemailer": "^8.0.1",

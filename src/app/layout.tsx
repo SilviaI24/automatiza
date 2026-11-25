@@ -3,6 +3,8 @@ import { Bricolage_Grotesque, Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import WhatsappFloat from "@/components/WhatsappFloat";
+import CookieBanner from "@/components/CookieBanner";
+import { CLAVE_CONSENTIMIENTO } from "@/lib/consent";
 import AnalyticsEvents from "@/components/AnalyticsEvents";
 
 const bricolage = Bricolage_Grotesque({
@@ -187,8 +189,28 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="es" className={`${bricolage.variable} ${geist.variable} ${geistMono.variable}`}>
       <body>
+        {/*
+          Consent Mode v2. Tiene que empapar dataLayer ANTES que el `config`
+          de gtag, por eso va aqui y no en un <Script>: este se ejecuta
+          mientras el navegador parsea el HTML, y los de abajo son
+          afterInteractive. Todo arranca denegado.
+
+          Las senales publicitarias se declaran porque Consent Mode v2 lo
+          exige, pero nunca se conceden: esta web no tiene Google Ads ni
+          remarketing. Aceptar solo abre analytics_storage.
+
+          La eleccion previa se restaura aqui mismo, sincrona, para que quien
+          ya dijo que si se mida desde el primer pageview y no desde que
+          hidrata React.
+        */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});try{if(localStorage.getItem('${CLAVE_CONSENTIMIENTO}')==='aceptado'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}`,
+          }}
+        />
         {children}
         <WhatsappFloat />
+        <CookieBanner />
         <AnalyticsEvents />
         <script
           type="application/ld+json"

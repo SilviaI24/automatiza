@@ -1,8 +1,23 @@
 type ParametrosEvento = Record<string, string | number | boolean | undefined>;
 
+type EstadoConsentimiento = Partial<
+  Record<
+    "analytics_storage" | "ad_storage" | "ad_user_data" | "ad_personalization",
+    "granted" | "denied"
+  >
+>;
+
 declare global {
   interface Window {
-    gtag?: (comando: "event", nombre: string, parametros?: ParametrosEvento) => void;
+    /**
+     * gtag acepta dos comandos en esta web: "event" para medir y "consent"
+     * para Consent Mode v2 (ver src/lib/consent.ts). Se declaran las dos
+     * firmas en vez de `any` para que un comando mal escrito falle en tsc.
+     */
+    gtag?: {
+      (comando: "event", nombre: string, parametros?: ParametrosEvento): void;
+      (comando: "consent", accion: "default" | "update", estado: EstadoConsentimiento): void;
+    };
   }
 }
 

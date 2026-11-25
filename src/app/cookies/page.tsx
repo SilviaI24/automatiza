@@ -2,6 +2,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import type { Metadata } from "next";
+import BotonConsentimiento from "@/components/BotonConsentimiento";
 
 export const metadata: Metadata = {
   title: "Política de Cookies",
@@ -34,7 +35,7 @@ export default function Cookies() {
 
               <div className="legal-section">
                 <h2>2. Cookies que utilizamos</h2>
-                <p>Esta web utiliza únicamente cookies <strong>técnicas o estrictamente necesarias</strong>. No utilizamos cookies de seguimiento, publicidad ni análisis de terceros.</p>
+                <p>Esta web utiliza cookies <strong>técnicas o estrictamente necesarias</strong>, que no requieren tu consentimiento, y una cookie de <strong>analítica</strong> de un tercero que solo se instala si la aceptas — la tienes detallada en el apartado 3. No utilizamos cookies de publicidad ni de perfilado.</p>
 
                 <div className="legal-table-wrap">
                   <table className="legal-table">
@@ -68,8 +69,40 @@ export default function Cookies() {
 
               <div className="legal-section">
                 <h2>3. Cookies de terceros</h2>
-                <p>Actualmente esta web <strong>no carga cookies de terceros</strong> (Google Analytics, Meta Pixel, herramientas de chat externas, etc.).</p>
-                <p>Si en el futuro incorporamos servicios de terceros que impliquen el uso de cookies, actualizaremos esta política y te solicitaremos tu consentimiento cuando sea necesario.</p>
+                <p>Esta web utiliza <strong>Google Analytics 4</strong> para saber qué páginas se visitan y cuáles no le sirven a nadie. Es el único tercero que carga. No usamos cookies de publicidad, ni de perfilado, ni cedemos ni vendemos estos datos.</p>
+                <p>Estas cookies <strong>solo se instalan si las aceptas</strong>. Mientras no lo hagas — y también si las rechazas — Google Analytics se ejecuta sin cookies, bajo el modo de consentimiento de Google (Consent Mode v2): no se guarda nada en tu navegador ni se te identifica.</p>
+
+                <div className="legal-table-wrap">
+                  <table className="legal-table">
+                    <thead>
+                      <tr>
+                        <th>Cookie</th>
+                        <th>Tipo</th>
+                        <th>Duración</th>
+                        <th>Finalidad</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><code>_ga</code></td>
+                        <td>Analítica</td>
+                        <td>2 años</td>
+                        <td>Distingue a los visitantes asignando un identificador aleatorio. La instala Google Analytics.</td>
+                      </tr>
+                      <tr>
+                        <td><code>_ga_SQWY9MS3RR</code></td>
+                        <td>Analítica</td>
+                        <td>2 años</td>
+                        <td>Mantiene el estado de la sesión de Google Analytics.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <p>El responsable de estas cookies es Google Ireland Limited. Puedes consultar su <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">política de privacidad</a> y <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener noreferrer">cómo usa las cookies</a>.</p>
+                <p>Tu elección se guarda en tu propio navegador y puedes cambiarla cuando quieras, con el mismo esfuerzo con el que la diste:</p>
+
+                <BotonConsentimiento />
               </div>
 
               <div className="legal-section">
