@@ -53,6 +53,10 @@ const faqs = [
     a: "No. Nos desplazamos cuando el proyecto lo pide, pero la mayor parte del trabajo es remoto. De nuestros clientes, unos están a veinte minutos y otros en Madrid o Valencia.",
   },
   {
+    q: "¿Sois una agencia de IA o una consultora de automatización?",
+    a: "Las dos cosas. Somos una agencia de IA en Gijón, Asturias, y lo que entregamos son sistemas que funcionan: agentes conversacionales y de voz, automatización de procesos y CRM con capas de IA. También formamos al equipo que los va a usar, porque un sistema que nadie sabe usar no sirve de nada.",
+  },
+  {
     q: "¿Con quién hablo si os contrato?",
     a: "Con quien diseña y construye el sistema. No hay comercial, ni gestor de cuenta, ni un equipo al que explicarle otra vez lo que ya contaste.",
   },
