@@ -57,7 +57,7 @@ export default function Casos() {
             <span className="eyebrow">Casos · Proyectos reales</span>
             <h1>Casos reales de<br />automatización <span className="serif">con IA</span><br />en empresas.</h1>
             <p className="lede">
-              Tres casos reales de automatización con IA en sectores distintos: administración de fincas, inmobiliaria y bufetes. El mismo patrón: un equipo saturado de gestión, un sistema que lo absorbe, y tiempo de vuelta para lo que importa.
+              Tres casos reales de automatización con IA en sectores distintos: administración de fincas, inmobiliaria y bufetes. El mismo patrón: un equipo saturado de gestión, un sistema que lo absorbe, y tiempo de vuelta para lo que importa. Los tres los ha construido <Link href="/nosotros" style={{ color: "var(--ink)", textDecoration: "underline" }}>una agencia de dos personas en Gijón, Asturias</Link>.
             </p>
             <div className="filters">
               {filters.map((f) => (

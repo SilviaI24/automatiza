@@ -11,7 +11,7 @@ export default function Footer() {
               <Image src="/assets/logo.svg" alt="Automatiza" width={30} height={30} />
               Automatiza<span className="dot">.</span>
             </Link>
-            <p>Diseñamos agentes IA y sistemas de automatización a medida para empresas que quieren operar con menos fricción. Trabajamos desde Gijón con clientes de toda España.</p>
+            <p>Diseñamos agentes IA y sistemas de automatización a medida para empresas que quieren operar con menos fricción. Somos una <Link href="/nosotros">agencia de automatización con IA en Gijón, Asturias</Link>, y trabajamos con clientes de toda España.</p>
           </div>
           <div>
             <p className="foot-label">Soluciones</p>
