@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { track } from "@/lib/analytics";
+import { track, trackLead } from "@/lib/analytics";
 import {
   PROCESOS, SEMANAS, COSTE_HORA_DEFECTO, TEXTO_VEREDICTO,
   calcular, type Veredicto,
@@ -69,6 +69,7 @@ export default function Diagnostico() {
       if (!res.ok) throw new Error();
       setEnvio("ok");
       track("diagnostico_enviado", { horas_ano: resultado.horasAno });
+      trackLead("calculadora");
     } catch {
       setEnvio("error");
     }
