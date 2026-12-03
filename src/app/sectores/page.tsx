@@ -61,9 +61,9 @@ const sectores = [
   {
     href: "/sectores/administracion-de-fincas",
     eyebrow: "Administración de fincas",
-    title: "100% de llamadas atendidas.\nSin ampliar la plantilla.",
+    title: "Llamadas atendidas en paralelo.\nSin ampliar la plantilla.",
     desc: "Agentes de voz que atienden propietarios a cualquier hora, clasifican la urgencia y gestionan proveedores automáticamente.",
-    stats: ["100% llamadas atendidas", "24/7 disponibilidad", "−70% tiempo en tareas repetitivas"],
+    stats: ["Sin cola de espera", "24/7 disponibilidad", "Hasta −70% de tiempo en tareas repetitivas"],
     cta: "Ver automatización para fincas",
   },
   {

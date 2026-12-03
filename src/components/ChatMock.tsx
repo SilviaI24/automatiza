@@ -4,12 +4,12 @@ import { useEffect, useRef } from "react";
 type ScriptItem = { type: "bot" | "user" | "tag"; text: string; delay: number };
 
 const script: ScriptItem[] = [
-  { type: "bot", text: "Hola, soy Ana del equipo de atención. ¿En qué puedo ayudarte?", delay: 600 },
+  { type: "bot", text: "Hola, soy Ana, la asistente virtual de Automatiza tu Empresa. ¿En qué puedo ayudarte?", delay: 600 },
   { type: "user", text: "Hola, quería información para implementarlo en mi negocio", delay: 1400 },
   { type: "bot", text: "Claro. ¿Qué tipo de negocio es y cuántas personas sois en el equipo?", delay: 1200 },
   { type: "user", text: "Administradora de fincas. Somos 6 personas y 80 comunidades.", delay: 1500 },
   { type: "tag", text: "Caso identificado · prioridad alta", delay: 900 },
-  { type: "bot", text: "Tenemos un caso muy parecido implementado. ¿Te agendo una llamada con Luis mañana a las 10:30?", delay: 1400 },
+  { type: "bot", text: "Tenemos un caso muy parecido implementado. ¿Te agendo una llamada con el equipo mañana a las 10:30?", delay: 1400 },
   { type: "user", text: "Sí, perfecto.", delay: 1200 },
   { type: "tag", text: "Cita confirmada · mañana 10:30", delay: 600 },
 ];
@@ -83,7 +83,7 @@ export default function ChatMock() {
           <div className="chat-avatar">A</div>
           <div>
             <div className="chat-name">Ana · Asistente IA</div>
-            <div className="chat-status">En línea · responde en &lt;2s</div>
+            <div className="chat-status">Ejemplo de conversación</div>
           </div>
           <div className="chat-tools"><span></span><span></span><span></span></div>
         </div>

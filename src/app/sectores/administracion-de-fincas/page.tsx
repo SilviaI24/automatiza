@@ -126,7 +126,7 @@ const problemas = [
 ];
 
 const soluciones = [
-  { t: "Agente de voz 24/7", d: "Atiende el 100% de las llamadas, clasifica por urgencia real y escala solo lo que necesita criterio humano." },
+  { t: "Agente de voz 24/7", d: "Atiende las llamadas en paralelo, clasifica por urgencia real y escala solo lo que necesita criterio humano." },
   { t: "Integración con tu software", d: "Consulta datos de cuotas, incidencias y comunidades en tiempo real desde la llamada o el chat." },
   { t: "WhatsApp Business", d: "Canal adicional para propietarios. Apertura de incidencias, confirmaciones y estado sin intervención del equipo." },
   { t: "CRM de incidencias", d: "Cada contacto queda registrado con fecha, canal, tipo y resolución. Histórico completo por comunidad." },
@@ -154,7 +154,7 @@ export default function FincasPage() {
             <span className="eyebrow">Sector · Administración de fincas</span>
             <h1>Automatización IA para<br /><span className="serif">administradoras</span><br />de fincas.</h1>
             <p className="lede">
-              Una administradora de fincas gestiona decenas o centenares de comunidades con un equipo reducido. El cuello de botella no es la capacidad del equipo — es el volumen de contacto repetitivo que lo consume. Un agente de IA atiende el 100% de las llamadas, clasifica cada incidencia y escala solo lo que requiere criterio humano.
+              Una administradora de fincas gestiona decenas o centenares de comunidades con un equipo reducido. El cuello de botella no es la capacidad del equipo — es el volumen de contacto repetitivo que lo consume. Un agente de IA atiende las llamadas en paralelo, sin cola de espera, clasifica cada incidencia y escala solo lo que requiere criterio humano.
             </p>
             <div className="hero-ctas" style={{ marginTop: "32px" }}>
               <Link href="/contacto" className="btn btn-accent">
@@ -212,9 +212,9 @@ export default function FincasPage() {
               ))}
             </div>
             <div className="stat-row" style={{ marginTop: "48px" }}>
-              <div className="stat"><div className="v">100<span className="ac">%</span></div><div className="l">de llamadas atendidas sin cola de espera</div></div>
+              <div className="stat"><div className="v">Sin cola</div><div className="l">de espera: el agente atiende las llamadas en paralelo</div></div>
               <div className="stat"><div className="v">24/7</div><div className="l">disponibilidad, incluidos festivos y urgencias</div></div>
-              <div className="stat"><div className="v">−70<span className="ac">%</span></div><div className="l">tiempo del equipo en consultas repetitivas</div></div>
+              <div className="stat"><div className="v">Hasta −70<span className="ac">%</span></div><div className="l">tiempo del equipo en consultas repetitivas</div></div>
             </div>
           </div>
         </section>
@@ -250,8 +250,8 @@ export default function FincasPage() {
                 <div style={{ fontFamily: "'Geist Mono'", fontSize: "11px", color: "rgba(255,255,255,0.7)", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "16px" }}>Después</div>
                 <ul style={{ display: "flex", flexDirection: "column", gap: "10px", padding: 0, listStyle: "none" }}>
                   {[
-                    "El agente atiende el 100% de llamadas en paralelo, sin espera",
-                    "Urgencias escaladas en menos de 30 segundos al técnico de guardia",
+                    "El agente atiende las llamadas en paralelo, sin espera",
+                    "Urgencias escaladas de inmediato al técnico de guardia",
                     "Histórico completo de incidencias por comunidad en el CRM",
                     "El equipo empieza el día gestionando lo que importa",
                   ].map((item) => (

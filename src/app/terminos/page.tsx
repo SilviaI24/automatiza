@@ -28,7 +28,7 @@ export default function Terminos() {
 
               <div className="legal-section">
                 <h2>1. Objeto y titularidad</h2>
-                <p>El presente documento regula las condiciones de uso del sitio web <strong>www.automatizatuempresa.com</strong> (en adelante, "la web"), cuyo titular es <strong>Automatiza tu Empresa</strong>, con domicilio en Gijón, Asturias, España, y email de contacto <a href="mailto:hablemos@automatizatuempresa.com">hablemos@automatizatuempresa.com</a>.</p>
+                <p>El presente documento regula las condiciones de uso del sitio web <strong>www.automatizatuempresa.com</strong> (en adelante, "la web"), cuyo titular es <strong>Danna Andrade Mera</strong>, con NIF 51011371Q y nombre comercial <strong>Automatiza tu Empresa</strong>, con domicilio en Gijón, Asturias, España, y email de contacto <a href="mailto:hablemos@automatizatuempresa.com">hablemos@automatizatuempresa.com</a>.</p>
                 <p>El acceso y uso de esta web implica la aceptación plena de estos términos. Si no estás de acuerdo, te rogamos que no utilices el sitio.</p>
               </div>
 

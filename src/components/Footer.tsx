@@ -53,7 +53,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="foot-bottom">
-          <div>© 2026 Automatiza tu empresa · Todos los derechos reservados</div>
+          <div>© 2026 Automatiza tu Empresa · Todos los derechos reservados</div>
           <div className="links">
             <Link href="/politica-de-privacidad">Política de privacidad</Link>
             <Link href="/terminos">Términos</Link>
