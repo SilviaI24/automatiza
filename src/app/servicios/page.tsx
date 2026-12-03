@@ -44,6 +44,14 @@ const faqs = [
     q: "¿Por dónde empezar a automatizar mi empresa?",
     a: "El punto de partida es el diagnóstico de procesos. En 30 minutos analizamos cómo funciona tu empresa, detectamos qué procesos consumen más tiempo y cuánto vale automatizar cada uno. El informe y el plan de acción son tuyos, construyas la automatización con nosotros o no.",
   },
+  {
+    q: "¿Tenéis una agencia de automatización con IA en Asturias?",
+    a: "Sí. Somos una agencia de automatización con IA con base en Gijón, Asturias, y diseñamos agentes de voz y conversacionales, automatización de procesos y CRM con IA para empresas asturianas y de toda España. La formación en IA para equipos es presencial en Asturias y Madrid. Quienes los diseñamos y los construimos somos dos personas, y no hay intermediarios entre tú y quien hace el trabajo.",
+  },
+  {
+    q: "¿Qué puede automatizar con IA una empresa de Asturias?",
+    a: "Lo mismo que cualquier otra, porque lo que decide qué automatizar es el proceso, no la ubicación: atender el teléfono y las consultas repetitivas con un agente de voz o conversacional, filtrar y derivar solicitudes, hacer el seguimiento comercial en un CRM, o conectar las herramientas que ya usas para que dejen de pasarse datos a mano. Trabajamos sobre todo con administraciones de fincas, inmobiliarias, despachos, clínicas y empresas de mantenimiento. Si no sabes por dónde empezar, el diagnóstico de procesos de 30 minutos es el primer paso.",
+  },
 ];
 
 export default function Servicios() {
