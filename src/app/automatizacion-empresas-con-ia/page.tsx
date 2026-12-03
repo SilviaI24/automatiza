@@ -265,7 +265,7 @@ export default function AutomatizacionEmpresasConIA() {
               <Link href="/servicios/agentes-de-voz" className="svc-card-home">
                 <span className="eyebrow" style={{ marginBottom: "12px" }}>Agentes IA</span>
                 <h3>Agentes de voz y conversacionales</h3>
-                <p>Atienden, cualifican y resuelven por teléfono, WhatsApp y chat — sin intervención humana en el 70-80% de los casos.</p>
+                <p>Atienden, cualifican y resuelven por teléfono, WhatsApp y chat — hasta el 70-80% de los casos sin intervención humana.</p>
                 <span className="svc-card-link">Ver servicio →</span>
               </Link>
               <Link href="/servicios/automatizacion-de-procesos" className="svc-card-home">

@@ -40,9 +40,9 @@ export default function Home() {
                 <Link href="/calculadora-automatizacion" className="btn btn-secondary">Calcular cuánto puedes recuperar</Link>
               </div>
               <div className="hero-meta">
-                <div><span className="hero-cap">Customer journey completo</span><span className="lbl">Del primer contacto al cierre, sin fricción ni pasos manuales.</span></div>
+                <div><span className="hero-cap">Seguimiento de principio a fin</span><span className="lbl">Del primer contacto al cierre, sin fricción ni pasos manuales.</span></div>
                 <div><span className="hero-cap">Recursos donde importan</span><span className="lbl">Tu equipo dedicado a lo que solo una persona puede hacer.</span></div>
-                <div><span className="hero-cap">Operación que escala</span><span className="lbl">El sistema absorbe la gestión para que crezcas sin contratar.</span></div>
+                <div><span className="hero-cap">Operación que escala</span><span className="lbl">Crece sin que cada cliente nuevo exija contratar.</span></div>
               </div>
             </div>
             <ChatMock />
@@ -60,7 +60,7 @@ export default function Home() {
                 </h2>
               </div>
               <p className="desc" style={{ color: "#B8B6AE" }}>
-                Cada proyecto tiene su ritmo. Lo que no cambia: diagnóstico, construcción, producción. No desaparecemos después de entregar.
+                Cada proyecto tiene su ritmo. Lo que no cambia: diagnóstico, construcción, producción.
               </p>
             </div>
 
@@ -103,7 +103,7 @@ export default function Home() {
               <Link href="/servicios/agentes-de-voz" className="svc-card-home">
                 <span className="eyebrow" style={{ marginBottom: "12px" }}>01</span>
                 <h3>Agentes de voz y conversacionales</h3>
-                <p>Atienden, cualifican y resuelven por teléfono, WhatsApp y chat — sin intervención humana en el 70-80% de los casos.</p>
+                <p>Atienden, cualifican y resuelven por teléfono, WhatsApp y chat — hasta el 70-80% de los casos sin intervención humana.</p>
                 <span className="svc-card-link">Ver servicio →</span>
               </Link>
               <Link href="/servicios/automatizacion-de-procesos" className="svc-card-home">
@@ -184,7 +184,7 @@ export default function Home() {
                     <p>El equipo dedicaba la mayor parte de su jornada a atender llamadas entrantes — consultas rutinarias, incidencias repetidas, gestiones que no requerían criterio humano. Las urgencias reales se perdían entre el ruido. No había visibilidad sobre qué comunidades concentraban más actividad ni qué tipos de incidencia eran más frecuentes.</p>
                   </div>
                   <div className="caso-home-solucion">
-                    <p>Tras el diagnóstico, construimos agentes de voz y WhatsApp integrados con su CRM. El sistema atiende el 100% de las llamadas, clasifica cada contacto por tipo y urgencia, y escala al equipo solo cuando hace falta criterio real. El equipo tiene por primera vez visibilidad completa sobre el estado de cada comunidad.</p>
+                    <p>Tras el diagnóstico, construimos agentes de voz y WhatsApp integrados con su CRM. El sistema responde a las llamadas en paralelo, sin cola de espera; clasifica cada contacto por tipo y urgencia y escala al equipo solo cuando hace falta criterio real. El equipo tiene por primera vez visibilidad completa sobre el estado de cada comunidad.</p>
                   </div>
                 </div>
                 <div className="caso-home-footer">
@@ -203,7 +203,7 @@ export default function Home() {
                 </div>
                 <div className="caso-home-body">
                   <div className="caso-home-problema">
-                    <p>El equipo comercial dedicaba una parte considerable de su tiempo a tareas que no requerían su criterio: responder consultas repetidas, actualizar registros, hacer seguimiento manual de contactos sin cualificar. Resultado inevitable — menos tiempo para lo que importa: acompañar al cliente en una decisión de alta implicación personal y económica.</p>
+                    <p>El equipo comercial dedicaba una parte considerable de su tiempo a tareas que no requerían su criterio: responder consultas repetidas, actualizar registros, hacer seguimiento manual de contactos sin cualificar. El resultado: menos tiempo para lo que importa: acompañar al cliente en una decisión de alta implicación personal y económica.</p>
                   </div>
                   <div className="caso-home-solucion">
                     <p>Construimos agentes de IA y un CRM inteligente que absorbe la gestión operativa. El sistema cualifica, prioriza y hace seguimiento de forma automática. El equipo comercial ahora dedica su tiempo a lo que ningún sistema puede reemplazar: construir confianza y personalizar la experiencia de cada cliente.</p>
@@ -278,11 +278,11 @@ export default function Home() {
               </details>
               <details>
                 <summary>¿Necesito cambiar mis herramientas para implementar automatización con IA?</summary>
-                <p>No cambias nada. Nos conectamos a tus herramientas actuales — web, CRM, WhatsApp Business, calendario, ERP. El proceso lo conducimos nosotros de principio a fin.</p>
+                <p>En la mayoría de casos, no. Nos conectamos a tus herramientas actuales — web, CRM, WhatsApp Business, calendario, ERP. El proceso lo conducimos nosotros de principio a fin.</p>
               </details>
               <details>
                 <summary>¿Los agentes de IA cumplen con el RGPD y el AI Act en España?</summary>
-                <p>Sí. Infraestructura europea, retención mínima de datos, logs de auditoría y categorización de riesgo según el AI Act. Tu información no se usa para entrenamiento.</p>
+                <p>Están diseñados para cumplirlos: infraestructura europea, retención mínima de datos, logs de auditoría y categorización de riesgo según el AI Act. Tu información no se usa para entrenamiento.</p>
               </details>
               <details>
                 <summary>¿Qué procesos empresariales se pueden automatizar con IA?</summary>
@@ -353,7 +353,7 @@ export default function Home() {
                 name: "¿Necesito cambiar mis herramientas para implementar automatización con IA?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "No cambias nada. Nos conectamos a tus herramientas actuales — web, CRM, WhatsApp Business, calendario, ERP. El proceso lo conducimos nosotros de principio a fin.",
+                  text: "En la mayoría de casos, no. Nos conectamos a tus herramientas actuales — web, CRM, WhatsApp Business, calendario, ERP. El proceso lo conducimos nosotros de principio a fin.",
                 },
               },
               {
@@ -361,7 +361,7 @@ export default function Home() {
                 name: "¿Los agentes de IA cumplen con el RGPD y el AI Act en España?",
                 acceptedAnswer: {
                   "@type": "Answer",
-                  text: "Sí. Infraestructura europea, retención mínima de datos, logs de auditoría y categorización de riesgo según el AI Act. Tu información no se usa para entrenamiento.",
+                  text: "Están diseñados para cumplirlos: infraestructura europea, retención mínima de datos, logs de auditoría y categorización de riesgo según el AI Act. Tu información no se usa para entrenamiento.",
                 },
               },
               {

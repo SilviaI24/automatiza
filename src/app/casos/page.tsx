@@ -11,7 +11,7 @@ const cases = [
     detail: "3 personas en atención telefónica",
     dark: false,
     problema: "El equipo dedicaba la mayor parte de su jornada a atender llamadas entrantes — consultas rutinarias, incidencias repetidas, gestiones que no requerían criterio humano. Las urgencias reales se perdían entre el ruido. No había visibilidad sobre qué comunidades concentraban más actividad ni qué tipos de incidencia eran más frecuentes.",
-    solucion: "Tras el diagnóstico, construimos agentes de voz y WhatsApp integrados con su CRM. El sistema atiende el 100% de las llamadas, clasifica cada contacto por tipo y urgencia, y escala al equipo solo cuando hace falta criterio real. Las urgencias se gestionan sin demora. El equipo tiene por primera vez visibilidad completa sobre el estado de cada comunidad y los patrones de incidencia.",
+    solucion: "Tras el diagnóstico, construimos agentes de voz y WhatsApp integrados con su CRM. El sistema responde a las llamadas en paralelo, sin cola de espera; clasifica cada contacto por tipo y urgencia y escala al equipo solo cuando hace falta criterio real. Las urgencias se gestionan sin demora. El equipo tiene por primera vez visibilidad completa sobre el estado de cada comunidad y los patrones de incidencia.",
     tags: ["Agente de voz", "WhatsApp", "CRM inteligente"],
     service: "/servicios/agentes-de-voz",
   },

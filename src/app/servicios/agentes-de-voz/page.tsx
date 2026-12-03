@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     q: "¿Cómo se automatiza la atención telefónica de un negocio?",
-    a: "Para automatizar la atención telefónica se configura un agente de voz con IA entrenado sobre el negocio: servicios, precios, horarios y procedimientos. El agente atiende el 100% de las llamadas, responde las consultas repetibles y escala al equipo solo las que requieren criterio humano. La configuración incluye la integración con el CRM o sistema de gestión para que el agente pueda consultar datos en tiempo real.",
+    a: "Para automatizar la atención telefónica se configura un agente de voz con IA entrenado sobre el negocio: servicios, precios, horarios y procedimientos. El agente atiende las llamadas en paralelo, sin cola de espera, responde las consultas repetibles y escala al equipo solo las que requieren criterio humano. La configuración incluye la integración con el CRM o sistema de gestión para que el agente pueda consultar datos en tiempo real.",
   },
   {
     q: "¿Qué tipos de empresa pueden automatizar sus llamadas?",
@@ -192,7 +192,7 @@ export default function AgentesDeVoz() {
                 <div style={{ padding: "20px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "var(--r-md)", display: "flex", gap: "14px", alignItems: "flex-start" }}>
                   <div style={{ width: "32px", height: "32px", borderRadius: "8px", background: "var(--accent)", color: "var(--accent-ink)", display: "grid", placeItems: "center", fontWeight: "700", flexShrink: 0 }}>!</div>
                   <p style={{ fontSize: "14px", color: "#D8D5CE", lineHeight: "1.5" }}>
-                    <strong style={{ color: "var(--paper)" }}>Transparencia:</strong> el agente de voz notifica siempre al inicio de la llamada que se trata de un asistente. Cumple AI Act + LSSI. La voz es natural; la transparencia es innegociable.
+                    <strong style={{ color: "var(--paper)" }}>Transparencia:</strong> el agente de voz notifica siempre al inicio de la llamada que se trata de un asistente. Diseñado para cumplir el AI Act y la LSSI. La voz es natural; la transparencia es innegociable.
                   </p>
                 </div>
               </div>
