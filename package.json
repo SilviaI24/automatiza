@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "verificar:consentimiento": "node scripts/comprobar-consentimiento.mjs"
+    "verificar:consentimiento": "node scripts/comprobar-consentimiento.mjs",
+    "verificar:formularios": "node --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types scripts/comprobar-formularios.mjs"
   },
   "dependencies": {
     "@types/nodemailer": "^8.0.1",

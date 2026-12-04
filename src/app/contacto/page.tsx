@@ -11,7 +11,7 @@ export default function Contacto() {
   const [sent, setSent] = useState(false);
   const [error, setError] = useState(false);
   const [sending, setSending] = useState(false);
-  const [form, setForm] = useState({ name: "", company: "", email: "", phone: "", size: "10 — 50 personas", sector: "Servicios B2B", msg: "", day: "", slot: "" });
+  const [form, setForm] = useState({ name: "", company: "", email: "", phone: "", size: "10 — 50 personas", sector: "Servicios B2B", msg: "", day: "", slot: "", sitio: "" });
   const [consent, setConsent] = useState(false);
   const [checks, setChecks] = useState<string[]>([]);
 
@@ -68,25 +68,26 @@ export default function Contacto() {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit}>
+                  <input type="text" name="sitio" tabIndex={-1} autoComplete="off" aria-hidden="true" value={form.sitio} onChange={(e) => setForm({ ...form, sitio: e.target.value })} style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", opacity: 0 }} />
                   <div className="form-row split">
                     <div className="form-row" style={{ margin: 0 }}>
                       <label htmlFor="name">Nombre y apellidos</label>
-                      <input id="name" type="text" placeholder="María García" required value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
+                      <input id="name" maxLength={100} type="text" placeholder="María García" required value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
                     </div>
                     <div className="form-row" style={{ margin: 0 }}>
                       <label htmlFor="company">Empresa</label>
-                      <input id="company" type="text" placeholder="Tu empresa" required value={form.company} onChange={(e) => setForm({ ...form, company: e.target.value })} />
+                      <input id="company" maxLength={120} type="text" placeholder="Tu empresa" required value={form.company} onChange={(e) => setForm({ ...form, company: e.target.value })} />
                     </div>
                   </div>
 
                   <div className="form-row split">
                     <div className="form-row" style={{ margin: 0 }}>
                       <label htmlFor="email">Email</label>
-                      <input id="email" type="email" placeholder="maria@tuempresa.com" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} />
+                      <input id="email" maxLength={254} type="email" placeholder="maria@tuempresa.com" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} />
                     </div>
                     <div className="form-row" style={{ margin: 0 }}>
                       <label htmlFor="phone">Teléfono (opcional)</label>
-                      <input id="phone" type="tel" placeholder="+34 600 000 000" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} />
+                      <input id="phone" maxLength={30} type="tel" placeholder="+34 600 000 000" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} />
                     </div>
                   </div>
 
@@ -123,7 +124,7 @@ export default function Contacto() {
 
                   <div className="form-row">
                     <label htmlFor="msg">¿Qué proceso te está consumiendo más tiempo?</label>
-                    <textarea id="msg" placeholder="Ej: somos administradora de fincas, 60 comunidades, y el día 1 de cada mes el teléfono colapsa con consultas de cuotas e incidencias…" value={form.msg} onChange={(e) => setForm({ ...form, msg: e.target.value })} />
+                    <textarea id="msg" maxLength={5000} placeholder="Ej: somos administradora de fincas, 60 comunidades, y el día 1 de cada mes el teléfono colapsa con consultas de cuotas e incidencias…" value={form.msg} onChange={(e) => setForm({ ...form, msg: e.target.value })} />
                   </div>
 
                   <div className="form-row">
