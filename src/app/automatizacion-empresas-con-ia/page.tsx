@@ -170,7 +170,7 @@ export default function AutomatizacionEmpresasConIA() {
                 La automatización tiene niveles. Lo que tiene sentido para tu empresa depende de tu operación, tu equipo y tus procesos — no de lo que está de moda. Empezar por el nivel correcto es lo que marca la diferencia entre un proyecto que funciona y uno que se abandona.
               </p>
             </div>
-            <div className="process-grid process-grid-3" style={{ marginTop: "48px" }}>
+            <div className="process-grid" style={{ marginTop: "48px" }}>
               {niveles.map((item) => (
                 <div key={item.n} className="step">
                   <span className="n">{item.n}</span>

@@ -267,6 +267,7 @@ footer{background:var(--ink);color:#A8C4B0;padding:60px 0 40px;border-top:1px so
 .step .n{font-family:"Geist Mono";font-size:13px;color:var(--accent)}
 .step h3{font-size:26px;line-height:1.05}
 .step p{font-size:14px;color:#A8C4B0;line-height:1.55}
+.svc-section:not(.dark) .step p,.block:not(.process) .step p{color:var(--ink-2)}
 
 /* CASO */
 .case{background:var(--bg)}
@@ -657,6 +658,9 @@ td:first-child{font-weight:500;color:var(--ink);width:32%}
   section.block{padding:80px 0}
   .foot-grid{grid-template-columns:1fr}
   .page-hero{padding:48px 0 40px}
+  .page-hero h1{font-size:clamp(38px,11.5vw,56px);overflow-wrap:break-word;hyphens:auto}
+  .svc-head h2,.svc-head h3{overflow-wrap:break-word;hyphens:auto}
+  .cta-final h2{font-size:clamp(36px,11vw,56px);overflow-wrap:break-word;hyphens:auto}
   .float-card{display:none}
   .process-grid{grid-template-columns:1fr}
   .num-grid{grid-template-columns:1fr}

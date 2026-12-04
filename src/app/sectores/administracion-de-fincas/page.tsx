@@ -176,7 +176,7 @@ export default function FincasPage() {
               </div>
               <p className="desc">La mayoría de las llamadas que recibe una administradora de fincas son repetitivas, predecibles y no requieren criterio humano. Pero el equipo las responde todas igual.</p>
             </div>
-            <div className="process-grid process-grid-3" style={{ marginTop: "48px" }}>
+            <div className="process-grid" style={{ marginTop: "48px" }}>
               {problemas.map((p) => (
                 <div key={p.n} className="step">
                   <span className="n">{p.n}</span>
@@ -229,7 +229,7 @@ export default function FincasPage() {
               </div>
               <p className="desc">Una administradora con 60 comunidades y 3 personas en atención telefónica. El teléfono no paraba en todo el día.</p>
             </div>
-            <div style={{ marginTop: "40px", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "24px" }}>
+            <div style={{ marginTop: "40px", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,280px),1fr))", gap: "24px" }}>
               <div style={{ padding: "32px", background: "var(--paper)", border: "1px solid var(--line-soft)", borderRadius: "var(--r-lg)" }}>
                 <div style={{ fontFamily: "'Geist Mono'", fontSize: "11px", color: "var(--muted)", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "16px" }}>Antes</div>
                 <ul style={{ display: "flex", flexDirection: "column", gap: "10px", padding: 0, listStyle: "none" }}>

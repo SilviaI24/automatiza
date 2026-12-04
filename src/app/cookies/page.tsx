@@ -30,7 +30,7 @@ export default function Cookies() {
               <div className="legal-section">
                 <h2>1. ¿Qué son las cookies?</h2>
                 <p>Las cookies son pequeños archivos de texto que se almacenan en tu dispositivo cuando visitas una página web. Permiten que el sitio recuerde información sobre tu visita, lo que facilita la navegación y hace que la web funcione correctamente.</p>
-                <p>Esta web es propiedad de <strong>Automatiza tu Empresa</strong> (en adelante, "nosotros"). Esta política explica qué cookies utilizamos, para qué y cómo puedes controlarlas.</p>
+                <p>Esta web es propiedad de <strong>Automatiza tu Empresa</strong> (en adelante, &quot;nosotros&quot;). Esta política explica qué cookies utilizamos, para qué y cómo puedes controlarlas.</p>
               </div>
 
               <div className="legal-section">

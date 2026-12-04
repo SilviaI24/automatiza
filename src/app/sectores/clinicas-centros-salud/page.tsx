@@ -157,7 +157,7 @@ export default function ClinicasPage() {
               </div>
               <p className="desc">En muchas clínicas, el personal dedica una parte desproporcionada de su jornada a gestionar la agenda: llamadas, confirmaciones, cancelaciones y listas de espera. Todas son tareas que no requieren criterio clínico.</p>
             </div>
-            <div className="process-grid process-grid-3" style={{ marginTop: "48px" }}>
+            <div className="process-grid" style={{ marginTop: "48px" }}>
               {problemas.map((p) => (
                 <div key={p.n} className="step">
                   <span className="n">{p.n}</span>

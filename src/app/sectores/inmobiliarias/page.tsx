@@ -158,7 +158,7 @@ export default function InmobiliariasPage() {
               </div>
               <p className="desc">El tiempo de un comercial inmobiliario es su activo más escaso. La mayoría de las tareas que lo consumen no requieren su criterio ni su presencia.</p>
             </div>
-            <div className="process-grid process-grid-3" style={{ marginTop: "48px" }}>
+            <div className="process-grid" style={{ marginTop: "48px" }}>
               {problemas.map((p) => (
                 <div key={p.n} className="step">
                   <span className="n">{p.n}</span>

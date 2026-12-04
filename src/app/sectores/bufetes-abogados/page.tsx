@@ -157,7 +157,7 @@ export default function BufetesPage() {
               </div>
               <p className="desc">En muchos despachos, los abogados más senior dedican una parte de su jornada a tareas que no requieren su titulación ni su experiencia. Eso tiene un coste directo en facturación y en calidad del trabajo jurídico.</p>
             </div>
-            <div className="process-grid process-grid-3" style={{ marginTop: "48px" }}>
+            <div className="process-grid" style={{ marginTop: "48px" }}>
               {problemas.map((p) => (
                 <div key={p.n} className="step">
                   <span className="n">{p.n}</span>
