@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { TEXTO_VEREDICTO, SEMANAS, type Veredicto } from "@/lib/diagnostico";
+import { MAX_CUERPO, emailValido, ipDe, permitir } from "@/lib/formularios";
 
 const VERDE = "#1B5E3B";
 const LIMA = "#A3E635";
@@ -16,17 +17,23 @@ function esc(v: unknown): string {
 const num = (v: unknown, max: number) =>
   Math.max(0, Math.min(max, Math.round(Number(v) || 0)));
 
-const emailValido = (v: unknown): v is string =>
-  typeof v === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
-
 type FilaEntrante = { nombre?: unknown; horasSemana?: unknown; horasAno?: unknown; euros?: unknown; veredicto?: unknown };
 
 export async function POST(req: NextRequest) {
   try {
-    const data = await req.json();
+    if (!permitir(`diag-ip:${ipDe(req.headers)}`, 5, 3_600_000))
+      return NextResponse.json({ ok: false, error: "limite" }, { status: 429, headers: { "Retry-After": "3600" } });
+
+    const crudo = await req.text();
+    if (crudo.length > MAX_CUERPO) return NextResponse.json({ ok: false, error: "tamano" }, { status: 413 });
+    let data;
+    try { data = JSON.parse(crudo); } catch { return NextResponse.json({ ok: false, error: "cuerpo" }, { status: 400 }); }
     const email = typeof data?.email === "string" ? data.email.trim() : "";
 
     if (!emailValido(email)) return NextResponse.json({ ok: false, error: "email" }, { status: 400 });
+    // Escribimos a la dirección que nos dan: una misma persona no puede recibirlo más de 2 veces al día.
+    if (!permitir(`diag-email:${email.toLowerCase()}`, 2, 86_400_000))
+      return NextResponse.json({ ok: false, error: "limite" }, { status: 429, headers: { "Retry-After": "86400" } });
     if (data?.consent !== true) return NextResponse.json({ ok: false, error: "consent" }, { status: 400 });
 
     const novedades = data?.novedades === true;
@@ -43,7 +50,7 @@ export async function POST(req: NextRequest) {
         const color = v === "automatizar" ? VERDE : v === "documentar" ? "#5E7A68" : "#9AA89E";
         return `<tr>
   <td style="padding:12px 16px 12px 0;border-bottom:1px solid #E4EAE0;vertical-align:top">
-    <div style="font-size:14px;color:${TINTA};font-weight:500">${esc(f?.nombre)}</div>
+    <div style="font-size:14px;color:${TINTA};font-weight:500">${esc(String(f?.nombre ?? "").slice(0, 80))}</div>
     <div style="font-size:12px;color:${color};margin-top:3px">${esc(TEXTO_VEREDICTO[v].etiqueta)}</div>
   </td>
   <td style="padding:12px 0;border-bottom:1px solid #E4EAE0;text-align:right;white-space:nowrap;vertical-align:top">

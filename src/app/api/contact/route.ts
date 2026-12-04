@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
+import { MAX_CUERPO, ipDe, permitir, validarContacto } from "@/lib/formularios";
 
 const VERDE = "#1B5E3B";
 const LIMA = "#A3E635";
@@ -17,7 +18,21 @@ const cab = (v: unknown): string => String(v ?? "").replace(/[\r\n]+/g, " ").tri
 
 export async function POST(req: NextRequest) {
   try {
-    const data = await req.json();
+    if (!permitir(`contact:${ipDe(req.headers)}`, 5, 3_600_000))
+      return NextResponse.json({ ok: false, error: "limite" }, { status: 429, headers: { "Retry-After": "3600" } });
+
+    const crudo = await req.text();
+    if (crudo.length > MAX_CUERPO) return NextResponse.json({ ok: false, error: "tamano" }, { status: 413 });
+    let entrante: unknown;
+    try { entrante = JSON.parse(crudo); } catch { return NextResponse.json({ ok: false, error: "cuerpo" }, { status: 400 }); }
+
+    // Campo trampa: invisible para personas; si llega relleno es un bot. Respondemos ok para no darle pistas.
+    if (typeof (entrante as { sitio?: unknown })?.sitio === "string" && (entrante as { sitio: string }).sitio.trim())
+      return NextResponse.json({ ok: true });
+
+    const v = validarContacto(entrante);
+    if (!v.ok) return NextResponse.json({ ok: false, error: v.campo }, { status: 400 });
+    const data = v.datos;
 
     const transporter = nodemailer.createTransport({
       host: process.env.SMTP_HOST || "smtp.hostinger.com",
@@ -29,18 +44,18 @@ export async function POST(req: NextRequest) {
       },
     });
 
-    const rows = [
+    const rows = ([
       ["Nombre", data.name],
       ["Empresa", data.company],
       ["Email", data.email],
-      data.phone && ["Teléfono", data.phone],
+      data.phone ? ["Teléfono", data.phone] : null,
       ["Sector", data.sector],
       ["Equipo", data.size],
-      data.checks?.length && ["Intereses", Array.isArray(data.checks) ? data.checks.join(", ") : data.checks],
-      data.day && ["Días disponibles", data.day],
-      data.slot && ["Franja horaria", data.slot],
-    ]
-      .filter(Boolean)
+      data.checks.length ? ["Intereses", data.checks.join(", ")] : null,
+      data.day ? ["Días disponibles", data.day] : null,
+      data.slot ? ["Franja horaria", data.slot] : null,
+    ] as ([string, string] | null)[])
+      .filter((f): f is [string, string] => f !== null)
       .map(
         ([k, v]) =>
           `<tr><td style="padding:8px 16px 8px 0;color:#5E7A68;font-size:13px;white-space:nowrap;vertical-align:top">${esc(k)}</td><td style="padding:8px 0;font-size:14px;color:${TINTA}">${esc(v)}</td></tr>`
