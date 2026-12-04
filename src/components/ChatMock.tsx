@@ -72,13 +72,17 @@ export default function ChatMock() {
       }
     }
 
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      script.forEach(addBubble);
+      return;
+    }
     step();
     return () => { if (timerRef.current) clearTimeout(timerRef.current); };
   }, []);
 
   return (
     <div style={{ position: "relative" }}>
-      <div className="chat-mock">
+      <div className="chat-mock" aria-hidden="true">
         <div className="chat-head">
           <div className="chat-avatar">A</div>
           <div>

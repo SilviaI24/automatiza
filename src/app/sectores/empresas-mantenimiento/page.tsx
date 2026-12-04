@@ -157,7 +157,7 @@ export default function MantenimientoPage() {
               </div>
               <p className="desc">En mantenimiento, los errores de coordinación no son solo ineficiencias — son clientes sin servicio, técnicos mal despachados y guardias innecesarias. El margen de error es pequeño.</p>
             </div>
-            <div className="process-grid process-grid-3" style={{ marginTop: "48px" }}>
+            <div className="process-grid" style={{ marginTop: "48px" }}>
               {problemas.map((p) => (
                 <div key={p.n} className="step">
                   <span className="n">{p.n}</span>

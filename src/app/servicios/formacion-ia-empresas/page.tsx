@@ -415,7 +415,7 @@ export default function FormacionIaEmpresas() {
               </div>
             </div>
 
-            <div className="process-grid-3" style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: "24px", marginTop: "48px" }}>
+            <div className="process-grid-3" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,260px),1fr))", gap: "24px", marginTop: "48px" }}>
               <div style={{ padding: "28px", background: "var(--paper)", border: "1px solid var(--line-soft)", borderRadius: "var(--r-lg)" }}>
                 <div style={{ fontFamily: "'Geist Mono'", fontSize: "12px", color: "var(--accent)", marginBottom: "14px" }}>ANTES</div>
                 <h3 style={{ fontSize: "22px", marginBottom: "12px" }}>Entrevista y selección</h3>

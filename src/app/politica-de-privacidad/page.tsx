@@ -18,7 +18,7 @@ export default function PoliticaPrivacidad() {
           <div className="wrap">
             <span className="eyebrow">Legal</span>
             <h1>Política de <span className="serif">privacidad</span>.</h1>
-            <p className="lede">Última actualización: junio de 2026</p>
+            <p className="lede">Última actualización: diciembre de 2026</p>
           </div>
         </header>
 
@@ -53,6 +53,8 @@ export default function PoliticaPrivacidad() {
                   <li>Preferencia horaria para la llamada (opcional)</li>
                 </ul>
                 <p>En el <strong>formulario de descarga de la guía</strong> recogemos únicamente tu <strong>dirección de correo electrónico</strong>.</p>
+                <p>En la <strong>calculadora</strong> recogemos tu <strong>dirección de correo electrónico</strong>, el coste por hora y las horas que indicas para cada tarea, solo para calcular y enviarte el desglose.</p>
+                <p>Si aceptas las cookies de analítica, Google Analytics recoge además <strong>datos de navegación y uso de la web</strong> (por ejemplo, las páginas que visitas). Si las rechazas, no se recoge ninguno. Más detalle en la <Link href="/cookies">Política de cookies</Link>.</p>
                 <p>No recogemos datos especialmente sensibles, ni datos de menores de 14 años. No utilizamos formularios de registro ni cuentas de usuario.</p>
               </div>
 
@@ -64,6 +66,7 @@ export default function PoliticaPrivacidad() {
                   <li><strong>Gestionar la relación comercial</strong> que pueda derivarse del contacto inicial, incluyendo el envío de propuestas o presupuestos.</li>
                   <li><strong>Comunicaciones de seguimiento</strong> relacionadas con tu solicitud, nunca con fines publicitarios no solicitados.</li>
                   <li><strong>Enviarte el resultado de la calculadora</strong> que hayas solicitado, y poder contactarte una sola vez para saber si te resultó útil.</li>
+                  <li><strong>Medir el uso de la web</strong> de forma agregada para mejorarla, solo si aceptas las cookies de analítica.</li>
                   <li><strong>Enviarte comunicaciones periódicas</strong> sobre automatización, <strong>solo si marcas expresamente la casilla opcional</strong> prevista para ello. Son como mucho mensuales y puedes darte de baja desde cualquiera de ellas.</li>
                 </ul>
                 <p>No utilizamos tus datos para elaborar perfiles automatizados ni para tomar decisiones automáticas que te afecten.</p>
@@ -73,6 +76,7 @@ export default function PoliticaPrivacidad() {
                 <h2>4. Base jurídica del tratamiento</h2>
                 <p>La base jurídica que legitima el tratamiento es el <strong>consentimiento expreso</strong> que otorgas al marcar la casilla de aceptación del formulario de contacto (art. 6.1.a RGPD).</p>
                 <p>Para la gestión de la relación comercial precontractual, la base es la <strong>ejecución de medidas precontractuales</strong> a petición del interesado (art. 6.1.b RGPD).</p>
+                <p>Para la analítica web, la base es tu <strong>consentimiento</strong> (art. 6.1.a RGPD y art. 22.2 LSSI), que otorgas o rechazas en el banner de cookies y puedes cambiar en cualquier momento desde la <Link href="/cookies">Política de cookies</Link>.</p>
                 <p>En el caso de la calculadora, la base es igualmente tu <strong>consentimiento expreso</strong>, que otorgas al marcar la casilla correspondiente antes de enviar el formulario (art. 6.1.a RGPD).</p>
                 <p>El consentimiento para recibir comunicaciones periódicas es <strong>independiente y voluntario</strong>: aceptar que te enviemos el resultado no implica autorizarnos a incluirte en ninguna lista. Son dos casillas distintas y la segunda viene sin marcar. Puedes retirar cualquiera de los dos consentimientos en cualquier momento escribiéndonos o usando el enlace de baja, sin que ello afecte a la licitud del tratamiento previo.</p>
               </div>
@@ -90,6 +94,7 @@ export default function PoliticaPrivacidad() {
                 <p>Tus datos no se ceden a terceros salvo:</p>
                 <ul>
                   <li>Proveedores de servicios tecnológicos necesarios para el funcionamiento de la web (hosting, envío de emails), que actúan como encargados del tratamiento bajo contrato y con las garantías adecuadas.</li>
+                  <li>Google Ireland Limited, proveedor de Google Analytics, únicamente si aceptas las cookies de analítica.</li>
                   <li>Obligación legal o requerimiento de autoridades competentes.</li>
                 </ul>
                 <p>La infraestructura utilizada se encuentra en la <strong>Unión Europea</strong>. No realizamos transferencias internacionales de datos a países sin nivel de protección adecuado.</p>
@@ -101,7 +106,7 @@ export default function PoliticaPrivacidad() {
                 <ul>
                   <li><strong>Acceso:</strong> conocer qué datos tuyos tratamos.</li>
                   <li><strong>Rectificación:</strong> corregir datos inexactos o incompletos.</li>
-                  <li><strong>Supresión:</strong> solicitar que eliminemos tus datos ("derecho al olvido").</li>
+                  <li><strong>Supresión:</strong> solicitar que eliminemos tus datos (&quot;derecho al olvido&quot;).</li>
                   <li><strong>Limitación:</strong> solicitar que restrinjamos el tratamiento en determinadas circunstancias.</li>
                   <li><strong>Portabilidad:</strong> recibir tus datos en formato estructurado y de uso común.</li>
                   <li><strong>Oposición:</strong> oponerte al tratamiento en las circunstancias previstas por la ley.</li>
@@ -123,7 +128,7 @@ export default function PoliticaPrivacidad() {
 
               <div className="legal-section">
                 <h2>10. Cambios en esta política</h2>
-                <p>Podemos actualizar esta política de privacidad para adaptarla a cambios legislativos o en nuestros servicios. La fecha de "última actualización" indica cuándo se realizó la última revisión. Te recomendamos consultar esta página periódicamente.</p>
+                <p>Podemos actualizar esta política de privacidad para adaptarla a cambios legislativos o en nuestros servicios. La fecha de &quot;última actualización&quot; indica cuándo se realizó la última revisión. Te recomendamos consultar esta página periódicamente.</p>
               </div>
 
               <div className="legal-nav">
