@@ -246,8 +246,12 @@ export default function BufetesPage() {
               <p style={{ fontSize: "16px", lineHeight: "1.65", color: "var(--ink-2)", marginBottom: "24px" }}>
                 Automatizar un despacho empieza por separar con claridad qué es trabajo jurídico y qué es gestión operativa. El trabajo jurídico — análisis de casos, estrategia procesal, redacción de escritos — requiere la titulación y la experiencia del abogado. La gestión que lo rodea — filtrar consultas, enviar contratos, recopilar documentación, hacer seguimiento de presupuestos — no requiere ninguno de los tres. Ese segundo bloque es el que se puede automatizar. Un despacho que automatiza su gestión operativa recupera horas facturables sin contratar personal administrativo adicional.
               </p>
+              <Link href="/automatizar-despacho-de-abogados" style={{ fontSize: "14px", color: "var(--accent)", fontWeight: "500" }}>
+                Guía para despachos: qué automatizar primero y qué no →
+              </Link>
+              <br />
               <Link href="/automatizacion-empresas-con-ia" style={{ fontSize: "14px", color: "var(--accent)", fontWeight: "500" }}>
-                Guía completa: cómo automatizar tu empresa con IA →
+                Guía general: cómo automatizar tu empresa con IA →
               </Link>
               <p style={{ fontSize: "16px", lineHeight: "1.65", color: "var(--ink-2)", marginTop: "28px" }}>
                 No todo pasa por construir un sistema. A veces el primer paso es que un despacho sepa
