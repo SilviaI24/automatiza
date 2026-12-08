@@ -71,7 +71,7 @@ const faqs = [
   },
   {
     q: "¿Sois pocos para proyectos grandes?",
-    a: "Somos dos socios, David Jiménez y Danna Andrade, y eso no limita la capacidad: elegimos los proyectos con cuidado para mantener un trabajo a medida, y queremos crecer con proyectos de más alcance.",
+    a: "Somos dos socios, David Jiménez y Danna Andrade, y eso no limita la capacidad: elegimos los proyectos con cuidado para mantener un trabajo a medida, sea cual sea su tamaño.",
   },
   {
     q: "¿Qué pasa si mi proyecto no encaja con vosotros?",
@@ -140,7 +140,7 @@ export default function Nosotros() {
               </p>
               <p style={{ fontSize: "17px", lineHeight: "1.65", color: "var(--ink-2)" }}>
                 Somos selectivos con los proyectos que aceptamos para mantener un trabajo a
-                medida, y queremos que el negocio crezca con proyectos de más alcance. Si en el
+                medida. Si en el
                 diagnóstico vemos que lo tuyo no encaja, te lo decimos y te ahorramos el
                 presupuesto.
               </p>
