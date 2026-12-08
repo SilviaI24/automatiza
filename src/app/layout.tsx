@@ -163,17 +163,10 @@ const organizationSchema = {
         latitude: 43.5453,
         longitude: -5.6615,
       },
-      openingHoursSpecification: {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        opens: "09:00",
-        closes: "19:00",
-      },
       areaServed: [
         { "@type": "AdministrativeArea", name: "Asturias" },
         { "@type": "Country", name: "España" },
       ],
-      priceRange: "€€€",
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Servicios de automatización con IA",
