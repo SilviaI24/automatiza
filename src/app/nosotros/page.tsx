@@ -35,6 +35,7 @@ const socios = [
   },
   {
     nombre: "Danna Andrade",
+    linkedin: "https://www.linkedin.com/in/danna-automatizacion/",
     rol: "Diagnóstico de procesos, optimización operativa y CRM.",
     tags: ["Diagnóstico de procesos", "Optimización operativa", "CRM"],
     foto: "/assets/Danna.png",
