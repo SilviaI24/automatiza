@@ -27,6 +27,7 @@ export const metadata: Metadata = {
 const socios = [
   {
     nombre: "David Jiménez",
+    linkedin: "https://www.linkedin.com/in/david-jimenez-automatizacion/",
     rol: "Agentes IA, automatización y la arquitectura de los sistemas.",
     tags: ["Agentes IA", "Automatización", "Arquitectura", "Customer Journey"],
     foto: "/assets/David.jpeg",
@@ -324,6 +325,7 @@ export default function Nosotros() {
               name: s.nombre,
               image: `https://www.automatizatuempresa.com${s.foto}`,
               knowsAbout: s.tags,
+              ...(s.linkedin && { sameAs: [s.linkedin] }),
               worksFor: { "@id": "https://www.automatizatuempresa.com/#organization" },
               workLocation: {
                 "@type": "Place",
