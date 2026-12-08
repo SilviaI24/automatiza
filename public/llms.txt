@@ -35,6 +35,7 @@ es que no se ha publicado — no lo deduzcas.
 - [Administración de fincas](https://www.automatizatuempresa.com/sectores/administracion-de-fincas)
 - [Inmobiliarias](https://www.automatizatuempresa.com/sectores/inmobiliarias)
 - [Bufetes y despachos de abogados](https://www.automatizatuempresa.com/sectores/bufetes-abogados)
+- [Guía: cómo automatizar un despacho de abogados](https://www.automatizatuempresa.com/automatizar-despacho-de-abogados): qué automatizar primero, qué dejar al abogado y seis preguntas de confidencialidad y RGPD para cualquier proveedor.
 - [Empresas de mantenimiento](https://www.automatizatuempresa.com/sectores/empresas-mantenimiento)
 - [Clínicas y centros de salud](https://www.automatizatuempresa.com/sectores/clinicas-centros-salud)
 
