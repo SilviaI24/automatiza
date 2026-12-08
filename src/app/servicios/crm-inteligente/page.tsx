@@ -82,6 +82,10 @@ const faqs = [
     a: "Definimos contigo el perfil de cliente ideal (ICP) y los comportamientos que indican intención de compra: páginas visitadas, formularios enviados, emails abiertos, tiempo en la web, cargo del contacto. La IA combina esas señales y asigna una puntuación que actualiza en tiempo real.",
   },
   {
+    q: "¿Qué es un funnel de ventas y cómo ayuda un CRM con IA a controlarlo?",
+    a: "El funnel de ventas, o embudo de ventas, es el recorrido que sigue un lead desde el primer contacto hasta el cierre: captación, cualificación, propuesta y negociación. Un CRM con IA mide cuántas oportunidades hay en cada etapa del embudo, cuánto tiempo llevan en ella y cuáles se han quedado paradas, y hace avanzar automáticamente las que cumplen las condiciones definidas. Con el lead scoring, además, el equipo sabe qué leads del funnel tienen más probabilidad de cerrar y a cuáles llamar primero.",
+  },
+  {
     q: "¿Con qué herramientas se integra?",
     a: "Con más de 200 conectores: HubSpot, Salesforce, Pipedrive, Google Workspace, Slack, WhatsApp Business API, Mailchimp, Brevo, plataformas de facturación y ERPs. Si usas algo específico, pregúntanos.",
   },
