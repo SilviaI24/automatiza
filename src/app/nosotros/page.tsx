@@ -70,10 +70,6 @@ const faqs = [
     a: "Con quien diseña tu sistema, desde la primera llamada. No te pasamos de un comercial a un gestor de cuenta ni te hacemos explicar otra vez lo que ya contaste.",
   },
   {
-    q: "¿Sois pocos para proyectos grandes?",
-    a: "Somos dos socios, David Jiménez y Danna Andrade. Elegimos los proyectos con cuidado para mantener un trabajo a medida, sea cual sea su tamaño.",
-  },
-  {
     q: "¿Qué pasa si mi proyecto no encaja con vosotros?",
     a: "Te lo decimos en el diagnóstico y te ahorramos el presupuesto. Preferimos no hacer un proyecto que construir algo inútil.",
   },
