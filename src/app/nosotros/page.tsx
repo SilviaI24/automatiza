@@ -71,7 +71,7 @@ const faqs = [
   },
   {
     q: "¿Sois pocos para proyectos grandes?",
-    a: "Somos dos socios, David Jiménez y Danna Andrade, y eso no limita la capacidad: elegimos los proyectos con cuidado para mantener un trabajo a medida, sea cual sea su tamaño.",
+    a: "Somos dos socios, David Jiménez y Danna Andrade. Elegimos los proyectos con cuidado para mantener un trabajo a medida, sea cual sea su tamaño.",
   },
   {
     q: "¿Qué pasa si mi proyecto no encaja con vosotros?",
