@@ -50,7 +50,7 @@ export default function Contacto() {
           <div className="wrap">
             <span className="eyebrow">Contacto</span>
             <h1>Hablemos<br />de tu <span className="serif">empresa</span>.</h1>
-            <p className="lede">Cuéntanos cómo trabaja tu equipo. Escuchamos, hacemos las preguntas que importan y te damos una primera opinión honesta sobre qué podría automatizarse — y si tiene sentido hacerlo. Al otro lado estamos <Link href="/nosotros" style={{ color: "var(--ink)", textDecoration: "underline" }}>las dos personas</Link> que diseñan y construyen los sistemas. Estamos en Gijón, Asturias, y trabajamos con empresas de toda España.</p>
+            <p className="lede">Cuéntanos cómo trabaja tu equipo. Escuchamos, hacemos las preguntas que importan y te damos una primera opinión honesta sobre qué podría automatizarse — y si tiene sentido hacerlo. Al otro lado está <Link href="/nosotros" style={{ color: "var(--ink)", textDecoration: "underline" }}>la agencia de automatización con IA</Link> que diseña los sistemas. Estamos en Gijón, Asturias; trabajamos principalmente aquí y, en los proyectos que lo merecen, con empresas de toda España.</p>
           </div>
         </header>
 
