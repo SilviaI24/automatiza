@@ -78,6 +78,10 @@ const faqs = [
     a: "Trabajamos con el CRM que ya tienes — HubSpot, Salesforce, Pipedrive, Zoho, Notion, Airtable u otros. Si necesitas migrar, también lo gestionamos. El objetivo es que pierdas el mínimo tiempo posible en la transición.",
   },
   {
+    q: "¿Qué es el lead scoring y para qué sirve?",
+    a: "El lead scoring es asignar una puntuación a cada lead según su perfil y su comportamiento, para saber cuáles tienen más probabilidad de convertirse en cliente. Sirve para ordenar el trabajo comercial: el equipo llama primero a los leads con mejor puntuación en lugar de atenderlos por orden de llegada, y los que aún no están maduros pasan a un seguimiento automático hasta que lo estén. Sin lead scoring, todos los leads parecen iguales y el tiempo del equipo se reparte sin criterio.",
+  },
+  {
     q: "¿Cómo puntúa los leads la IA?",
     a: "Definimos contigo el perfil de cliente ideal (ICP) y los comportamientos que indican intención de compra: páginas visitadas, formularios enviados, emails abiertos, tiempo en la web, cargo del contacto. La IA combina esas señales y asigna una puntuación que actualiza en tiempo real.",
   },
