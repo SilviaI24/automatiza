@@ -79,15 +79,15 @@ const faqs = [
   },
   {
     q: "¿Qué es el lead scoring y para qué sirve?",
-    a: "El lead scoring es asignar una puntuación a cada lead según su perfil y su comportamiento, para saber cuáles tienen más probabilidad de convertirse en cliente. Sirve para ordenar el trabajo comercial: el equipo llama primero a los leads con mejor puntuación en lugar de atenderlos por orden de llegada, y los que aún no están maduros pasan a un seguimiento automático hasta que lo estén. Sin lead scoring, todos los leads parecen iguales y el tiempo del equipo se reparte sin criterio.",
+    a: "El lead scoring es asignar una puntuación a cada lead según su perfil y su comportamiento, para saber cuáles tienen más probabilidad de convertirse en cliente. Sirve para ordenar el trabajo comercial: el equipo llama primero a los leads con mejor puntuación en lugar de atenderlos por orden de llegada, y los que aún no están maduros pasan a un seguimiento automático hasta que lo estén. En Automatiza definimos contigo los criterios de puntuación y los configuramos en tu CRM.",
   },
   {
     q: "¿Cómo puntúa los leads la IA?",
     a: "Definimos contigo el perfil de cliente ideal (ICP) y los comportamientos que indican intención de compra: páginas visitadas, formularios enviados, emails abiertos, tiempo en la web, cargo del contacto. La IA combina esas señales y asigna una puntuación que actualiza en tiempo real.",
   },
   {
-    q: "¿Qué es un funnel de ventas y cómo ayuda un CRM con IA a controlarlo?",
-    a: "El funnel de ventas, o embudo de ventas, es el recorrido que sigue un lead desde el primer contacto hasta el cierre: captación, cualificación, propuesta y negociación. Un CRM con IA mide cuántas oportunidades hay en cada etapa del embudo, cuánto tiempo llevan en ella y cuáles se han quedado paradas, y hace avanzar automáticamente las que cumplen las condiciones definidas. Con el lead scoring, además, el equipo sabe qué leads del funnel tienen más probabilidad de cerrar y a cuáles llamar primero.",
+    q: "¿Qué es un funnel de ventas (embudo de ventas) y cómo se controla con un CRM con IA?",
+    a: "El funnel de ventas, o embudo de ventas, es el recorrido que sigue un lead desde el primer contacto hasta el cierre: captación, cualificación, propuesta y negociación. Un CRM con IA mide cuántas oportunidades hay en cada etapa del embudo, cuánto tiempo llevan en ella y cuáles se han quedado paradas, y hace avanzar automáticamente las que cumplen las condiciones definidas. Con el lead scoring, el equipo sabe además qué leads tienen más probabilidad de cerrar. En Automatiza lo configuramos sobre el CRM que ya usas.",
   },
   {
     q: "¿Con qué herramientas se integra?",
