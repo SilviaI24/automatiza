@@ -169,6 +169,10 @@ const organizationSchema = {
         opens: "09:00",
         closes: "19:00",
       },
+      areaServed: [
+        { "@type": "AdministrativeArea", name: "Asturias" },
+        { "@type": "Country", name: "España" },
+      ],
       priceRange: "€€€",
       hasOfferCatalog: {
         "@type": "OfferCatalog",

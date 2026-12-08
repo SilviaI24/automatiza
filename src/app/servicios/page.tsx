@@ -46,7 +46,8 @@ const faqs = [
   },
   {
     q: "¿Tenéis una agencia de automatización con IA en Asturias?",
-    a: "Sí. Somos una agencia de automatización con IA con base en Gijón, Asturias, y diseñamos agentes de voz y conversacionales, automatización de procesos y CRM con IA para empresas asturianas y, en los proyectos que lo merecen, de toda España. La formación en IA para equipos es presencial en Asturias y Madrid. Trabajamos con trato directo con quien diseña tu proyecto.",
+    a: "Sí. Somos una agencia de automatización con IA con base en Gijón, Asturias, y diseñamos agentes de voz y conversacionales, automatización de procesos y CRM con IA para empresas asturianas y, en los proyectos que lo merecen, de toda España. La formación en IA para equipos es presencial en Asturias y Madrid.",
+    enlace: { href: "/nosotros", texto: "Quiénes somos y cómo trabajamos →" },
   },
   {
     q: "¿Qué puede automatizar con IA una empresa de Asturias?",
@@ -380,6 +381,9 @@ export default function Servicios() {
                   <details key={faq.q}>
                     <summary>{faq.q}</summary>
                     <p>{faq.a}</p>
+                    {faq.enlace && (
+                      <p><Link href={faq.enlace.href} style={{ color: "var(--ink)", textDecoration: "underline" }}>{faq.enlace.texto}</Link></p>
+                    )}
                   </details>
                 ))}
               </div>
