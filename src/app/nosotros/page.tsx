@@ -6,17 +6,17 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: { absolute: "Agencia de automatización con IA en Asturias | Automatiza" },
-  description: "Consultora de automatización con IA en Gijón, Asturias. Dos personas que diseñan y construyen los sistemas — hablas con quien hace el trabajo.",
+  description: "Agencia de automatización con IA en Gijón, Asturias: agentes de voz, automatización de procesos y CRM con IA, con trato directo con quien diseña tu proyecto.",
   openGraph: {
     title: "Agencia de automatización con IA en Asturias | Automatiza tu Empresa",
-    description: "Consultora de automatización con IA en Gijón, Asturias. Dos personas que diseñan y construyen los sistemas — hablas con quien hace el trabajo.",
+    description: "Agencia de automatización con IA en Gijón, Asturias: agentes de voz, automatización de procesos y CRM con IA, con trato directo con quien diseña tu proyecto.",
     url: "https://www.automatizatuempresa.com/nosotros",
     images: [{ url: "/og.png", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Agencia de automatización con IA en Asturias | Automatiza tu Empresa",
-    description: "Consultora de automatización con IA en Gijón, Asturias. Hablas con quien diseña y construye el sistema.",
+    description: "Agencia de automatización con IA en Gijón, Asturias. Trato directo con quien diseña tu proyecto.",
     images: ["/og.png"],
   },
   alternates: {
@@ -55,11 +55,11 @@ const servicios = [
 const faqs = [
   {
     q: "¿Dónde estáis?",
-    a: "En Gijón, Asturias. Somos dos personas y trabajamos desde aquí para empresas de toda España.",
+    a: "En Gijón, Asturias. Trabajamos principalmente aquí y, en los proyectos que lo merecen, nos desplazamos o trabajamos online con empresas de toda España.",
   },
   {
     q: "¿Trabajáis solo con empresas de Asturias?",
-    a: "No. Nos desplazamos cuando el proyecto lo pide, pero la mayor parte del trabajo es remoto. De nuestros clientes, unos están a veinte minutos y otros en Madrid o Valencia.",
+    a: "No. Nuestra base y la mayor parte del trabajo presencial están en Asturias, pero en los proyectos que merecen la pena nos desplazamos o los gestionamos online, para empresas de toda España.",
   },
   {
     q: "¿Sois una agencia de IA o una consultora de automatización?",
@@ -67,11 +67,11 @@ const faqs = [
   },
   {
     q: "¿Con quién hablo si os contrato?",
-    a: "Con quien diseña y construye el sistema. No hay comercial, ni gestor de cuenta, ni un equipo al que explicarle otra vez lo que ya contaste.",
+    a: "Con quien diseña tu sistema, desde la primera llamada. No te pasamos de un comercial a un gestor de cuenta ni te hacemos explicar otra vez lo que ya contaste.",
   },
   {
-    q: "¿Cuántas personas sois?",
-    a: "Dos: David Jiménez y Danna Andrade. Quien te atiende es quien diseña y construye el sistema.",
+    q: "¿Sois pocos para proyectos grandes?",
+    a: "Somos dos socios, David Jiménez y Danna Andrade, y eso no limita la capacidad: elegimos los proyectos con cuidado para mantener un trabajo a medida, y queremos crecer con proyectos de más alcance.",
   },
   {
     q: "¿Qué pasa si mi proyecto no encaja con vosotros?",
@@ -90,7 +90,7 @@ export default function Nosotros() {
             <h1>Agencia de automatización<br />con IA en Asturias.<br />Detrás, <span className="serif">personas</span>.</h1>
             <p className="lede">
               Somos una agencia de automatización con IA con base en Gijón, Asturias, y
-              trabajamos para empresas de toda España. Venimos del marketing digital. Eso nos dio algo que la mayoría de equipos técnicos no tienen: entender el negocio antes de tocar una línea de código. Cuando sumamos esa visión a la capa de automatización e IA, el resultado es distinto — sistemas que encajan con cómo funciona realmente una empresa, no con cómo debería funcionar en teoría.
+              trabajamos principalmente en Asturias y, en los proyectos que lo merecen, para empresas de toda España. Venimos del marketing digital. Eso nos dio algo que la mayoría de equipos técnicos no tienen: entender el negocio antes de tocar una línea de código. Cuando sumamos esa visión a la capa de automatización e IA, el resultado es distinto — sistemas que encajan con cómo funciona realmente una empresa, no con cómo debería funcionar en teoría.
             </p>
 
             <div className="row" style={{ marginTop: "36px", display: "flex", flexWrap: "wrap", gap: "12px" }}>
@@ -131,22 +131,22 @@ export default function Nosotros() {
             <div style={{ maxWidth: "760px" }}>
               <span className="eyebrow">Cómo trabajamos</span>
               <h2 style={{ marginTop: "20px", fontSize: "clamp(32px,4vw,52px)", marginBottom: "28px" }}>
-                Hablas con quien diseña y construye <span className="serif">tu sistema.</span>
+                Hablas con quien diseña <span className="serif">tu sistema.</span>
               </h2>
               <p style={{ fontSize: "17px", lineHeight: "1.65", color: "var(--ink-2)", marginBottom: "20px" }}>
-                Quien te atiende en la primera llamada es quien diseña el sistema y quien lo
-                construye, de principio a fin — no hay comercial, ni gestor de cuenta, ni un
-                equipo al que explicarle otra vez lo que ya contaste.
+                Quien te atiende en la primera llamada es quien diseña el sistema y lleva el
+                proyecto de principio a fin — sin pasar por un comercial ni un gestor de
+                cuenta, y sin explicar otra vez lo que ya contaste.
               </p>
               <p style={{ fontSize: "17px", lineHeight: "1.65", color: "var(--ink-2)" }}>
-                Si en el diagnóstico vemos que lo tuyo no encaja con cómo trabajamos, te lo
-                decimos y te ahorramos el presupuesto.
+                Somos selectivos con los proyectos que aceptamos para mantener un trabajo a
+                medida, y queremos que el negocio crezca con proyectos de más alcance. Si en el
+                diagnóstico vemos que lo tuyo no encaja, te lo decimos y te ahorramos el
+                presupuesto.
               </p>
-              {/* {{PENDIENTE: respuesta sobre capacidad y continuidad (ausencias, varios proyectos a la vez, colaboradores en proyectos grandes). Pendiente de redactar por el usuario: no publicar texto inventado.}} */}
               <p style={{ fontSize: "17px", lineHeight: "1.65", color: "var(--ink-2)", marginTop: "20px" }}>
-                Estamos en Asturias y nos desplazamos cuando el proyecto lo pide, pero la mayor
-                parte del trabajo es remoto: de nuestros clientes, unos están a veinte minutos y
-                otros en Madrid o Valencia.
+                Trabajamos principalmente en Gijón y Asturias. En los proyectos que merecen la
+                pena nos desplazamos o los gestionamos online, estén donde estén.
               </p>
             </div>
           </div>
@@ -191,7 +191,7 @@ export default function Nosotros() {
         {/* PERSONAS */}
         <section style={{ padding: "80px 0" }}>
           <div className="wrap">
-            <span className="eyebrow">Las dos personas</span>
+            <span className="eyebrow">Quiénes somos</span>
             <div className="socios-grid socios-compact">
               {socios.map((x) => (
                 <div key={x.nombre} className="socio-card">

@@ -1,9 +1,10 @@
 # Automatiza tu Empresa
 
 > Agencia de automatización de procesos con IA con base en Gijón, Asturias, que
-> trabaja para empresas de toda España. Dos personas —David Jiménez y Danna
-> Andrade— diseñan y construyen los sistemas: no hay comercial ni gestor de
-> cuenta de por medio.
+> trabaja principalmente en Asturias y, en los proyectos que lo merecen, para
+> empresas de toda España (con desplazamiento u online). Sus socios —David
+> Jiménez y Danna Andrade— diseñan los sistemas y tratan directamente con el
+> cliente: no hay comercial ni gestor de cuenta de por medio.
 
 Qué hace: diagnóstico de procesos, automatización de tareas repetitivas, agentes
 de voz y conversacionales, CRM inteligente y formación en IA para equipos.
