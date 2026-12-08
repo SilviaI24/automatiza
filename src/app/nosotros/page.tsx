@@ -118,7 +118,7 @@ export default function Nosotros() {
               ))}
             </div>
             <p style={{ marginTop: "28px", fontSize: "15px", color: "var(--ink-2)" }}>
-              Trabajamos sobre todo con <Link href="/sectores" style={{ color: "var(--ink)", textDecoration: "underline" }}>administraciones de fincas, inmobiliarias, despachos, clínicas y empresas de mantenimiento</Link>.
+              Trabajamos sobre todo con <Link href="/sectores" style={{ color: "var(--ink)", textDecoration: "underline" }}>administraciones de fincas, inmobiliarias, despachos, clínicas y empresas de mantenimiento</Link>. Más sobre lo que hacemos desde Gijón: <Link href="/agencia-automatizacion-asturias" style={{ color: "var(--ink)", textDecoration: "underline" }}>agencia de automatización e inteligencia artificial en Asturias</Link>.
             </p>
           </div>
         </section>

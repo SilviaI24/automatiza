@@ -47,7 +47,7 @@ const faqs = [
   {
     q: "¿Tenéis una agencia de automatización con IA en Asturias?",
     a: "Sí. Somos una agencia de automatización con IA con base en Gijón, Asturias, y diseñamos agentes de voz y conversacionales, automatización de procesos y CRM con IA para empresas asturianas y, en los proyectos que lo merecen, de toda España. La formación en IA para equipos es presencial en Asturias y Madrid.",
-    enlace: { href: "/nosotros", texto: "Quiénes somos y cómo trabajamos →" },
+    enlace: { href: "/agencia-automatizacion-asturias", texto: "Nuestra agencia de automatización con IA en Asturias →" },
   },
   {
     q: "¿Qué puede automatizar con IA una empresa de Asturias?",
