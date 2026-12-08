@@ -293,6 +293,22 @@ export default function Nosotros() {
           }),
         }}
       />
+      {/* AboutPage apunta al LocalBusiness de layout.tsx, igual que ContactPage en /contacto. */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            "@id": "https://www.automatizatuempresa.com/nosotros#webpage",
+            url: "https://www.automatizatuempresa.com/nosotros",
+            name: "Quiénes somos — Automatiza tu Empresa",
+            isPartOf: { "@id": "https://www.automatizatuempresa.com/#website" },
+            about: { "@id": "https://www.automatizatuempresa.com/#business" },
+            mainEntity: { "@id": "https://www.automatizatuempresa.com/#business" },
+          }),
+        }}
+      />
       {/*
         Las dos personas como entidades propias. Sin jobTitle: la pagina no
         atribuye cargos a nadie y no vamos a inventarlos aqui.
