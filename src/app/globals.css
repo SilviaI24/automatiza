@@ -84,6 +84,7 @@ section.block{padding:120px 0;position:relative}
 .page-hero h1{font-size:clamp(56px,8vw,104px);letter-spacing:-0.045em;margin-top:24px;max-width:14ch}
 .page-hero h1 .serif{color:var(--accent)}
 .page-hero h1 .accent{color:var(--accent)}
+.page-hero h1.h1-largo{font-size:clamp(32px,6vw,72px);max-width:20ch;hyphens:manual}
 .page-hero .lede{font-size:19px;color:var(--ink-2);line-height:1.55;max-width:600px;margin-top:32px}
 
 /* Final CTA (shared) */
